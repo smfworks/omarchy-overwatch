@@ -675,6 +675,18 @@ export const TOOLS: OsintTool[] = [
 
   // —— People search ——
   {
+    id: 'usersearch',
+    name: 'UserSearch',
+    category: 'people-search',
+    url: 'https://usersearch.com/',
+    description: 'Username, email and phone research across public sources and integrated premium data in one platform.',
+    tags: ['username', 'email', 'phone', 'accounts'],
+    opsec: 'active',
+    pricing: 'freemium',
+    inputs: ['username', 'email', 'phone'],
+    notes: 'Some username searches need no account; full access requires an account and premium data is paid. Searches query third-party sources and may be logged; corroborate results.',
+  },
+  {
     id: 'truepeoplesearch',
     name: 'TruePeopleSearch',
     category: 'people-search',
